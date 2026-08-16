@@ -22,6 +22,7 @@ This list focuses on tools that provide data on funding rounds, limited partner 
 * [PitchBook](https://pitchbook.com) - Comprehensive data on the private and public equity markets.
 * [Dealroom.co](https://dealroom.co) - Global data platform for intelligence on startups, innovation, high-growth companies, ecosystems, and investment strategies.
 * [Mattermark](https://mattermark.com) - Tools for VCs and sales teams to discover high-growth companies.
+* [GitDealFlow](https://gitdealflow.com) - Alternative-data platform that ranks early-stage companies by GitHub engineering activity (commit velocity, contributor growth) across 15 sectors and 350+ startups, with a free weekly signal report and an MCP server for AI agents.
 
 ## LP & Fund Intelligence
 *Resources for understanding Limited Partners (LPs) and fund structures.*
