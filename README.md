@@ -38,6 +38,7 @@ This list focuses on tools that provide data on funding rounds, limited partner 
 * [Signal by NFX](https://signal.nfx.com) - The fundraising network for founders and VCs.
 * [Wellfound (formerly AngelList)](https://wellfound.com) - The primary platform for finding talent and investing in startups.
 * [AngelList Venture](https://venture.angellist.com) - Venture investing platform for fund managers and syndicates.
+* [First Check Atlas](https://creditable.vc/first-check/lead-investors) - Free index of pre-seed and seed leads, co-leads and participants with source links and published pitch instructions where available.
 
 ## Market Research & Trends
 * [CB Insights](https://www.cbinsights.com) - Tech market intelligence platform that analyzes data points on venture capital, startups, patents, partnerships and news.
