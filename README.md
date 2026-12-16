@@ -43,6 +43,7 @@ This list focuses on tools that provide data on funding rounds, limited partner 
 * [CB Insights](https://www.cbinsights.com) - Tech market intelligence platform that analyzes data points on venture capital, startups, patents, partnerships and news.
 * [Tracxn](https://tracxn.com) - Market intelligence platform for private company data and emerging sectors.
 * [Exploding Topics](https://explodingtopics.com) - Surfacing rapidly growing topics before they take off.
+* [SPV Guide](https://spvguide.com/) - Tracks SPV formation activity, private company funding rounds and institutional valuations using public SEC filings.
 
 ---
 
